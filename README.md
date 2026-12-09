@@ -659,6 +659,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/sreevyasa-09/LeetCode-DSA/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/sreevyasa-09/LeetCode-DSA/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/sreevyasa-09/LeetCode-DSA/tree/master/0101-symmetric-tree) |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/sreevyasa-09/LeetCode-DSA/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/sreevyasa-09/LeetCode-DSA/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/sreevyasa-09/LeetCode-DSA/tree/master/2196-create-binary-tree-from-descriptions) |
@@ -671,6 +672,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/sreevyasa-09/LeetCode-DSA/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/sreevyasa-09/LeetCode-DSA/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/sreevyasa-09/LeetCode-DSA/tree/master/0101-symmetric-tree) |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/sreevyasa-09/LeetCode-DSA/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
 | [1202-smallest-string-with-swaps](https://github.com/sreevyasa-09/LeetCode-DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/sreevyasa-09/LeetCode-DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -688,6 +690,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/sreevyasa-09/LeetCode-DSA/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/sreevyasa-09/LeetCode-DSA/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/sreevyasa-09/LeetCode-DSA/tree/master/0101-symmetric-tree) |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/sreevyasa-09/LeetCode-DSA/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/sreevyasa-09/LeetCode-DSA/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/sreevyasa-09/LeetCode-DSA/tree/master/2196-create-binary-tree-from-descriptions) |
@@ -696,6 +699,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/sreevyasa-09/LeetCode-DSA/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/sreevyasa-09/LeetCode-DSA/tree/master/0101-symmetric-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/sreevyasa-09/LeetCode-DSA/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/sreevyasa-09/LeetCode-DSA/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/sreevyasa-09/LeetCode-DSA/tree/master/1202-smallest-string-with-swaps) |
