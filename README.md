@@ -138,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/sreevyasa-09/LeetCode-DSA/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/sreevyasa-09/LeetCode-DSA/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/sreevyasa-09/LeetCode-DSA/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/sreevyasa-09/LeetCode-DSA/tree/master/0319-bulb-switcher) |
 | [0396-rotate-function](https://github.com/sreevyasa-09/LeetCode-DSA/tree/master/0396-rotate-function) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/sreevyasa-09/LeetCode-DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/sreevyasa-09/LeetCode-DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -1245,4 +1246,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0374-guess-number-higher-or-lower](https://github.com/sreevyasa-09/LeetCode-DSA/tree/master/0374-guess-number-higher-or-lower) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/sreevyasa-09/LeetCode-DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
